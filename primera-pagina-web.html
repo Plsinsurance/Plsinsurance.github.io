@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="PLS Insurance — Paola Poliak, Jacksonville, Florida. Seguros personales y comerciales en español. Cotización gratis por WhatsApp 904-310-2776." />
+<link rel="icon" href="data:," />
+<title>PLS Insurance — Paola Poliak | Jacksonville, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0b120e;
+    --deep:#062e1f;
+    --deep-2:#0a3d29;
+    --green:#159947;
+    --bright:#2fbf71;
+    --wa:#1faa55;
+    --wa-hover:#178a44;
+    --paper:#f4f7f4;
+    --card:#ffffff;
+    --muted:#4c5a50;
+    --line:#dce5dd;
+    --on-deep:#ffffff;
+    --on-deep-muted:#c9ddd0;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#0a0f0c;
+      --card:#121a14;
+      --ink:#eef4ef;
+      --muted:#a9bbae;
+      --line:#243329;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(720px 420px at 88% -10%, rgba(47,191,113,.28), transparent 62%),
+      radial-gradient(520px 380px at -8% 108%, rgba(21,153,71,.20), transparent 60%),
+      linear-gradient(155deg,var(--deep) 0%,var(--deep-2) 58%,#051f15 100%);
+    color:var(--on-deep);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -120px -190px auto;
+    width:420px;height:420px;border-radius:50%;
+    border:1px solid rgba(255,255,255,.10);
+    box-shadow:0 0 0 56px rgba(255,255,255,.03),0 0 0 112px rgba(255,255,255,.02);
+    pointer-events:none;
+  }
+  .topbar{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:22px 0 8px;position:relative;z-index:1;flex-wrap:wrap;
+  }
+  /* Reserved logo space — Paola drops her own logo here */
+  .logo-slot{
+    min-width:196px;min-height:56px;
+    display:flex;align-items:center;justify-content:center;
+    border:1.5px dashed rgba(255,255,255,.38);
+    border-radius:12px;padding:10px 18px;
+    font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:.14em;
+    font-size:.82rem;text-transform:uppercase;color:rgba(255,255,255,.82);
+    text-align:center;
+  }
+  .handle{
+    font-family:"Archivo",sans-serif;font-weight:700;font-size:.95rem;
+    color:var(--on-deep);text-decoration:none;
+    display:inline-flex;align-items:center;min-height:44px;padding:8px 4px;
+  }
+  .handle span{color:var(--bright)}
+  .handle small{display:block;font-family:"Public Sans",sans-serif;font-weight:500;
+    font-size:.8rem;color:var(--on-deep-muted);letter-spacing:.02em}
+
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;
+    padding:44px 0 58px;position:relative;z-index:1;
+  }
+  .place{
+    display:inline-flex;align-items:center;gap:8px;
+    font-weight:700;font-size:.86rem;letter-spacing:.04em;
+    color:#b9ecd0;margin:0 0 18px;
+  }
+  .place::before{content:"";width:26px;height:2px;background:var(--bright);border-radius:2px}
+  h1{
+    font-family:"Archivo",sans-serif;font-weight:900;
+    font-size:clamp(2.15rem,5.4vw,3.7rem);
+    line-height:1.04;letter-spacing:-.02em;margin:0 0 20px;
+    text-wrap:balance;
+  }
+  h1 .hl{color:var(--bright)}
+  .lede{
+    font-size:clamp(1.02rem,1.6vw,1.16rem);line-height:1.65;
+    color:var(--on-deep-muted);margin:0 0 30px;max-width:34rem;
+  }
+  .lede strong{color:#fff}
+  .cta-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .btn-wa{
+    display:inline-flex;align-items:center;gap:11px;
+    background:var(--wa);color:#fff;text-decoration:none;
+    font-family:"Archivo",sans-serif;font-weight:800;font-size:1.05rem;
+    padding:16px 26px;border-radius:999px;min-height:56px;
+    box-shadow:0 14px 30px rgba(0,0,0,.32);
+    transition:background .18s ease,transform .18s ease;
+  }
+  .btn-wa:hover{background:var(--wa-hover);transform:translateY(-1px)}
+  .btn-wa:focus-visible,.handle:focus-visible,.foot a:focus-visible{
+    outline:3px solid var(--bright);outline-offset:3px;border-radius:999px;
+  }
+  .btn-wa svg{flex:none}
+  .phone{font-size:.95rem;color:var(--on-deep-muted);line-height:1.45}
+  .phone a{color:#fff;font-weight:700;text-decoration:none;display:inline-block;padding:6px 0}
+  .phone a:hover{text-decoration:underline}
+
+  /* ---------- Incluye card ---------- */
+  .card{
+    background:var(--card);color:var(--ink);
+    border-radius:22px;padding:30px 30px 24px;
+    box-shadow:0 28px 56px rgba(0,0,0,.30);
+  }
+  .card h2{
+    font-family:"Archivo",sans-serif;font-weight:800;font-size:1.28rem;
+    letter-spacing:-.01em;margin:0 0 6px;
+  }
+  .card .sub{color:var(--muted);font-size:.94rem;margin:0 0 18px;line-height:1.5}
+  .includes{list-style:none;margin:0;padding:0}
+  .includes li{
+    display:flex;gap:12px;align-items:flex-start;
+    padding:13px 0;border-top:1px solid var(--line);
+    font-size:1rem;line-height:1.45;font-weight:500;
+  }
+  .includes li:first-child{border-top:0;padding-top:2px}
+  .check{
+    flex:none;width:24px;height:24px;border-radius:50%;
+    background:rgba(21,153,71,.14);color:var(--green);
+    display:grid;place-items:center;margin-top:1px;
+  }
+  @media (prefers-color-scheme: dark){
+    .check{background:rgba(47,191,113,.18);color:var(--bright)}
+  }
+
+  /* ---------- Precio ---------- */
+  .price{padding:52px 0 8px}
+  .price-grid{
+    display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:30px 34px;
+  }
+  .price-big{
+    font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:-.02em;
+    font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.05;margin:0;color:var(--ink);
+  }
+  .price-big span{color:var(--green)}
+  @media (prefers-color-scheme: dark){.price-big span{color:var(--bright)}}
+  .price p{margin:0;color:var(--muted);line-height:1.6;font-size:1rem;max-width:32rem}
+  .btn-dark{
+    display:inline-flex;align-items:center;gap:10px;white-space:nowrap;
+    background:#0b120e;color:#fff;text-decoration:none;
+    font-family:"Archivo",sans-serif;font-weight:800;font-size:1rem;
+    padding:15px 24px;border-radius:999px;min-height:54px;
+    transition:background .18s ease,transform .18s ease;
+  }
+  .btn-dark:hover{background:var(--deep-2);transform:translateY(-1px)}
+  .btn-dark:focus-visible{outline:3px solid var(--bright);outline-offset:3px}
+  @media (prefers-color-scheme: dark){
+    .btn-dark{background:var(--bright);color:#04150c}
+    .btn-dark:hover{background:#45d186}
+  }
+
+  /* ---------- Cierre / footer ---------- */
+  .closing{padding:44px 0 54px;text-align:center}
+  .closing .push{
+    font-family:"Archivo",sans-serif;font-weight:800;
+    font-size:clamp(1.35rem,3vw,1.9rem);letter-spacing:-.01em;margin:0 0 8px;
+  }
+  .closing .push span{color:var(--green)}
+  @media (prefers-color-scheme: dark){.closing .push span{color:var(--bright)}}
+  .closing p{color:var(--muted);margin:0;line-height:1.6}
+  .foot{
+    border-top:1px solid var(--line);padding:22px 0 30px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    color:var(--muted);font-size:.92rem;line-height:1.55;
+  }
+  .foot strong{color:var(--ink);font-family:"Archivo",sans-serif}
+  .foot a{color:var(--ink);font-weight:700;text-decoration:none;
+    display:inline-flex;align-items:center;min-height:36px;padding:4px 2px}
+  .foot a:hover{text-decoration:underline}
+
+  /* ---------- Mobile ---------- */
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:34px;padding:30px 0 46px}
+    .price-grid{grid-template-columns:1fr;gap:16px;padding:26px 24px}
+    .btn-dark{justify-content:center;width:100%}
+    .cta-row{gap:12px}
+    .btn-wa{width:100%;justify-content:center}
+    .phone{width:100%;text-align:center}
+    .logo-slot{min-width:168px;min-height:52px}
+    .card{padding:26px 24px 20px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn-wa,.btn-dark{transition:none}
+    .btn-wa:hover,.btn-dark:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <!-- Espacio reservado para el logo de PLS Insurance -->
+      <div class="logo-slot" role="img" aria-label="Espacio reservado para el logo de PLS Insurance">PLS&nbsp;Insurance</div>
+      <a class="handle" href="https://wa.me/19043102776" target="_blank" rel="noopener">
+        <span>
+          <span>@plsinsurance</span>
+          <small>Paola Poliak · Jacksonville, Florida</small>
+        </span>
+      </a>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <p class="place">Seguros personales y comerciales · En español</p>
+        <h1>Protege tu carro, tu casa y tu negocio, <span class="hl">sin pagar de más</span> y sin enredos.</h1>
+        <p class="lede">Soy <strong>Paola Poliak, de PLS Insurance en Jacksonville</strong>. Te ayudo en español a entender tu seguro, comparar compañías y elegir la cobertura que sí te protege a ti, a tu familia y a tu negocio. Sin letra chica escondida.</p>
+        <div class="cta-row">
+          <a class="btn-wa" href="https://wa.me/19043102776" target="_blank" rel="noopener" aria-label="Cotiza gratis por WhatsApp al 904-310-2776">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            Cotiza gratis por WhatsApp
+          </a>
+          <p class="phone">Escríbeme directo<br><a href="https://wa.me/19043102776" target="_blank" rel="noopener">904-310-2776</a></p>
+        </div>
+      </div>
+
+      <section class="card" aria-labelledby="incluye-title">
+        <h2 id="incluye-title">Qué incluye</h2>
+        <p class="sub">Todo en un solo lugar, explicado en palabras sencillas.</p>
+        <ul class="includes">
+          <li><span class="check" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Seguro de auto, casa, inquilinos y vida</li>
+          <li><span class="check" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Seguro comercial y de contratistas</li>
+          <li><span class="check" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Seguro de trucking y vehículos comerciales</li>
+          <li><span class="check" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Cotización gratis y comparación de compañías</li>
+          <li><span class="check" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Te explico todo en palabras sencillas, en español</li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="price" aria-labelledby="precio-title">
+    <div class="price-grid">
+      <h2 class="price-big" id="precio-title">Cotización <span>gratis</span></h2>
+      <p>El precio depende de tu caso, tu carro, tu casa o tu negocio, y de la cobertura que elijas. Sin compromiso.</p>
+      <a class="btn-dark" href="https://wa.me/19043102776" target="_blank" rel="noopener">Cotiza gratis por WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="closing">
+    <p class="push">Estamos siempre para ayudar. <span>¡Vamos, protege lo tuyo hoy!</span></p>
+    <p>Escríbeme por WhatsApp y lo vemos juntos, sin enredos.</p>
+  </section>
+
+  <footer class="foot">
+    <div><strong>PLS Insurance</strong> · Paola Poliak<br>Jacksonville, Florida · @plsinsurance</div>
+    <div>WhatsApp<br><a href="https://wa.me/19043102776" target="_blank" rel="noopener">904-310-2776</a></div>
+  </footer>
+</main>
+
+</body>
+</html>
